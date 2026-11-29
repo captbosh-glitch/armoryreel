@@ -24,5 +24,7 @@
   {"slug": "ben-kenobi", "name": "Ben Kenobi", "photo": "benkenobi", "actor": "Alec Guinness", "imdb": "nm0000027", "films": ["star-wars", "the-empire-strikes-back", "return-of-the-jedi"]},
   {"slug": "darth-vader", "name": "Darth Vader", "photo": "darthvader", "actor": "David Prowse", "imdb": "nm0001190", "films": ["star-wars", "the-empire-strikes-back", "return-of-the-jedi"]},
   {"slug": "darth-maul", "name": "Darth Maul", "photo": "darthmaul", "actor": "Ray Park", "imdb": "nm0661917", "films": ["the-phantom-menace"]},
-  {"slug": "anakin-skywalker", "name": "Anakin Skywalker", "photo": "anakinskywalker", "actor": "Hayden Christensen", "imdb": "nm0159789", "films": ["attack-of-the-clones", "revenge-of-the-sith"]}
+  {"slug": "anakin-skywalker", "name": "Anakin Skywalker", "photo": "anakinskywalker", "actor": "Hayden Christensen", "imdb": "nm0159789", "films": ["attack-of-the-clones", "revenge-of-the-sith"]},
+  {"slug": "obi-wan-kenobi", "name": "Obi-Wan Kenobi", "photo": "obiwan", "actor": "Ewan McGregor", "imdb": "nm0000191", "films": ["the-phantom-menace", "attack-of-the-clones", "revenge-of-the-sith"]},
+  {"slug": "qui-gon-jinn", "name": "Qui-Gon Jinn", "photo": "quigonjin", "actor": "Liam Neeson", "imdb": "nm0000553", "films": ["the-phantom-menace"]}
 ]
