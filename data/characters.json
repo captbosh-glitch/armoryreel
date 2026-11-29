@@ -19,5 +19,10 @@
   {"slug": "dutchs-team", "name": "Dutch’s team", "photo": "dutchsteam", "note": "The commando rescue squad", "films": ["predator"]},
   {"slug": "swat-team", "name": "SWAT team", "photo": "swat", "note": "The officers at the Cyberdyne siege", "films": ["terminator-2"]},
   {"slug": "llewelyn-moss", "name": "Llewelyn Moss", "photo": "llewelynmoss", "actor": "Josh Brolin", "imdb": "nm0000982", "films": ["no-country-for-old-men"]},
-  {"slug": "t-800", "name": "The Terminator", "photo": "terminator", "actor": "Arnold Schwarzenegger", "imdb": "nm0000216", "films": ["the-terminator"], "category": "machines"}
+  {"slug": "t-800", "name": "The Terminator", "photo": "terminator", "actor": "Arnold Schwarzenegger", "imdb": "nm0000216", "films": ["the-terminator"], "category": "machines"},
+  {"slug": "luke-skywalker", "name": "Luke Skywalker", "photo": "lukeskywalker", "actor": "Mark Hamill", "imdb": "nm0000434", "films": ["star-wars", "the-empire-strikes-back", "return-of-the-jedi"]},
+  {"slug": "ben-kenobi", "name": "Ben Kenobi", "photo": "benkenobi", "actor": "Alec Guinness", "imdb": "nm0000027", "films": ["star-wars", "the-empire-strikes-back", "return-of-the-jedi"]},
+  {"slug": "darth-vader", "name": "Darth Vader", "photo": "darthvader", "actor": "David Prowse", "imdb": "nm0001190", "films": ["star-wars", "the-empire-strikes-back", "return-of-the-jedi"]},
+  {"slug": "darth-maul", "name": "Darth Maul", "photo": "darthmaul", "actor": "Ray Park", "imdb": "nm0662748", "films": ["the-phantom-menace"]},
+  {"slug": "anakin-skywalker", "name": "Anakin Skywalker", "photo": "anakinskywalker", "actor": "Hayden Christensen", "imdb": "nm0159789", "films": ["attack-of-the-clones", "revenge-of-the-sith"]}
 ]
