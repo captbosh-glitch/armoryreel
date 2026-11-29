@@ -89,7 +89,7 @@
   },
   {
     "slug": "hattori-hanzo-katana", "art": "katana", "name": "Hattori Hanzo Katana", "title_lines": ["Hattori Hanzo", "Katana"],
-    "category": "blades", "type": "Sword", "films": ["kill-bill-vol-1"],
+    "category": "blades", "type": "Sword", "films": ["kill-bill-vol-1", "kill-bill-vol-2"],
     "carriers": ["the-bride"],
     "lede": "The Bride’s sword in Kill Bill Vol. 1 (2003).",
     "tags": ["Blades", "Sword", "The Bride"],

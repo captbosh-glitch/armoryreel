@@ -39,9 +39,13 @@
   {"slug": "ghostbusters", "title": "Ghostbusters", "year": 1984, "genre": "sci-fi", "poster": "ghostbusters", "imdb": "tt0087332"},
 
   {"slug": "kill-bill-vol-1", "title": "Kill Bill Vol. 1", "year": 2003, "genre": "martial-arts", "poster": "killbill", "imdb": "tt0266697"},
+  {"slug": "kill-bill-vol-2", "title": "Kill Bill Vol. 2", "year": 2004, "genre": "martial-arts", "poster": "killbill2", "imdb": "tt0378194"},
   {"slug": "seven-samurai", "title": "Seven Samurai", "year": 1954, "genre": "martial-arts", "poster": "sevensamurai", "imdb": "tt0047478"},
   {"slug": "crouching-tiger-hidden-dragon", "title": "Crouching Tiger, Hidden Dragon", "year": 2000, "genre": "martial-arts", "poster": "crouchingtiger", "imdb": "tt0190332"},
   {"slug": "enter-the-dragon", "title": "Enter the Dragon", "year": 1973, "genre": "martial-arts", "poster": "enterthedragon", "imdb": "tt0070034"},
+  {"slug": "game-of-death", "title": "Game of Death", "year": 1978, "genre": "martial-arts", "poster": "gameofdeath", "imdb": "tt0077594"},
+  {"slug": "revenge-of-the-ninja", "title": "Revenge of the Ninja", "year": 1983, "genre": "martial-arts", "poster": "revengeoftheninja", "imdb": "tt0086192"},
+  {"slug": "ninja-assassin", "title": "Ninja Assassin", "year": 2009, "genre": "martial-arts", "poster": "ninjaassassin", "imdb": "tt1186367"},
 
   {"slug": "the-fellowship-of-the-ring", "title": "The Fellowship of the Ring", "year": 2001, "genre": "fantasy", "poster": "fellowshipofthering", "imdb": "tt0120737"},
   {"slug": "the-avengers", "title": "The Avengers", "year": 2012, "genre": "fantasy", "poster": "avengers", "imdb": "tt0848228"},
