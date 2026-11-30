@@ -23,3 +23,8 @@ Live at https://captbosh-glitch.github.io/armoryreel/ (noindexed for now).
    Videos are YouTube ids (`yt`) with a caption, credit and duration.
 3. Run the build. It stops on a bad reference or a missing gallery photo, and lists
    images on disk that no page uses yet.
+
+## Film order
+
+Films list A-Z by title, ignoring a leading "The" or "A". Give a film a `"series"` (e.g. `"Star Wars"`)
+to keep a franchise together: its films sort under the series name, in release order.

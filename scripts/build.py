@@ -38,8 +38,11 @@ def load(name):
 
 
 CATS, FILMS, CHARS, WEAPONS, SITE = load('categories'), load('films'), load('characters'), load('weapons'), load('site')
-# films list A-Z everywhere, ignoring a leading "The" or "A"
-FILMS.sort(key=lambda f: re.sub(r'^(the|a) ', '', re.sub(r'[^a-z0-9 ]', '', f['title'].lower())))
+# films list A-Z everywhere, ignoring a leading "The" or "A"; a film with a "series"
+# sorts under the series name, and a series' films stay together in release order
+def _az(s):
+    return re.sub(r'^(the|a) ', '', re.sub(r'[^a-z0-9 ]', '', s.lower()))
+FILMS.sort(key=lambda f: (_az(f['series']), f['year']) if f.get('series') else (_az(f['title']), 0))
 GENRES = load('genres')   # films have a genre; weapons (and living-weapon characters) have a category
 CAT = {c['slug']: c for c in CATS}
 GENRE = {g['slug']: g for g in GENRES}
