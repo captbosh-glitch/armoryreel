@@ -11,7 +11,13 @@
     "die-hard",
     "kill-bill-vol-1",
     "robocop",
-    "the-beastmaster"
+    "the-beastmaster",
+    "star-wars",
+    "the-empire-strikes-back",
+    "return-of-the-jedi",
+    "the-phantom-menace",
+    "attack-of-the-clones",
+    "revenge-of-the-sith"
   ],
   "not_used": [
     "weapons/m41a.jpg"
