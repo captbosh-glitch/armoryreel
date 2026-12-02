@@ -32,14 +32,14 @@
       "dir": "hansolo_blaster",
       "photos": [
         {"f": "hansolo1.jpg", "cap": "Han takes aim in Star Wars", "meta": "Film still"},
-        {"f": "hansolo4.jpg", "cap": "Han on Cloud City in The Empire Strikes Back", "meta": "Film still"},
-        {"f": "hansolo3.jpg", "cap": "Han on Endor in Return of the Jedi", "meta": "Film still"},
+        {"f": "hansolo4.jpg", "film": "the-empire-strikes-back", "cap": "Han on Cloud City in The Empire Strikes Back", "meta": "Film still"},
+        {"f": "hansolo3.jpg", "film": "return-of-the-jedi", "cap": "Han on Endor in Return of the Jedi", "meta": "Film still"},
         {"f": "hansolo2.jpg", "cap": "The prop, side view", "meta": "Studio photo"},
         {"f": "hansolo5.jpg", "cap": "The prop, three-quarter view", "meta": "Studio photo"}
       ],
       "videos": [
         {"cap": "Han shoots first: Greedo in the Mos Eisley cantina (original cut)", "meta": "Film clip · Mr Caballero", "dur": "1:15", "yt": "la7uuFsCIrg"},
-        {"cap": "Dinner with Vader: Han opens fire on Cloud City", "meta": "Film clip · CT-5 /501", "dur": "1:12", "yt": "ad9n9qWkVxo"}
+        {"film": "the-empire-strikes-back", "cap": "Dinner with Vader: Han opens fire on Cloud City", "meta": "Film clip · CT-5 /501", "dur": "1:12", "yt": "ad9n9qWkVxo"}
       ]
     }
   },
