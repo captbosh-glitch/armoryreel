@@ -105,27 +105,27 @@ def weapon_art(w):
     return asset(f'photos/{art}.jpg') or asset(f'weapons/{art}.jpg')
 
 
-def gallery(w):
+def gallery(w, kind='weapon'):
+    """A weapon's or character's own photos and clips; each item's film defaults to its first film."""
     g = w.get('gallery') or {}
     folder, first = g.get('dir', w['slug']), w['films'][0]
     photos = []
     for p in g.get('photos', []):
         rel = f'gallery/{p.get("dir", folder)}/{p["f"]}'
         if not asset(rel):
-            errors.append(f'weapon {w["slug"]}: missing gallery photo assets/{rel}')
-        photos.append(dict(p, rel=rel, film=p.get('film', first), weapon=w['slug']))
-    videos = [dict(v, film=v.get('film', first), weapon=w['slug']) for v in g.get('videos', [])]
-    errors.extend(f'weapon {w["slug"]}: gallery item {x.get("f") or x["yt"]} is tagged {x["film"]}, not one of its films'
+            errors.append(f'{kind} {w["slug"]}: missing gallery photo assets/{rel}')
+        photos.append(dict(p, rel=rel, film=p.get('film', first), **{kind: w['slug']}))
+    videos = [dict(v, film=v.get('film', first), **{kind: w['slug']}) for v in g.get('videos', [])]
+    errors.extend(f'{kind} {w["slug"]}: gallery item {x.get("f") or x["yt"]} is tagged {x["film"]}, not one of its films'
                   for x in photos + videos if x['film'] not in w['films'])
     return photos, videos
 
 
 def film_gallery(f):
-    """Every gallery photo and video tagged with film f, across its weapons (a shared clip once)."""
+    """Every gallery photo and video tagged with film f, across its weapons and characters (a shared clip once)."""
     photos, videos, seen = [], [], set()
-    for w in W_BY_FILM[f]:
-        ps, vs = GALLERIES[w['slug']]
-        photos += [dict(p, meta=f'{p["meta"]} · {w["name"]}') for p in ps if p['film'] == f and p['rel'] not in seen and not seen.add(p['rel'])]
+    for x, (ps, vs) in [(w, GALLERIES[w['slug']]) for w in W_BY_FILM[f]] + [(c, CHAR_GALLERIES[c['slug']]) for c in C_BY_FILM[f]]:
+        photos += [dict(p, meta=f'{p["meta"]} · {x["name"]}') for p in ps if p['film'] == f and p['rel'] not in seen and not seen.add(p['rel'])]
         videos += [v for v in vs if v['film'] == f and v['yt'] not in seen and not seen.add(v['yt'])]
     return photos, videos
 
@@ -135,6 +135,7 @@ W_BY_FILM = {f: [w for w in WEAPONS if f in w['films']] for f in FILM}
 W_BY_CHAR = {c: [w for w in WEAPONS if c in w['carriers']] for c in CHAR}
 C_BY_FILM = {f: [c for c in CHARS if f in c['films']] for f in FILM}
 GALLERIES = {w['slug']: gallery(w) for w in WEAPONS}
+CHAR_GALLERIES = {c['slug']: gallery(c, 'character') for c in CHARS}
 ARTS = {w['slug']: weapon_art(w) for w in WEAPONS}
 
 if errors:
@@ -541,6 +542,8 @@ def build_char(c):
     if c.get('category'):
         rows.append(('Category', CAT[c['category']]['name']))
     weapons = f'<div class="cards3">{"".join(wcard(w, R) for w in ws)}</div>' if ws else empty('No weapons on file yet.')
+    photos, videos = CHAR_GALLERIES[c['slug']]
+    gal = f'<div class="wrap">{gallery_html(photos, videos, R, c["films"])}</div>' if photos or videos else ''
     main = f'''<main>
   <div class="dtop"><div class="wrap">
     <div class="crumbs"><a href="{R}characters/">Characters</a><i>/</i><a href="{R}films/{films[0]['slug']}/">{esc(films[0]['title'])} ({films[0]['year']})</a><i>/</i>{esc(c['name'])}</div>
@@ -559,11 +562,13 @@ def build_char(c):
     <div class="sec-head"><h2>Weapons carried</h2></div>
     {weapons}
   </div></section>
+  {gal}
   {sec('Appears in', f'<div class="films">{"".join(film_card(x, R) for x in films)}</div>')}
 </main>'''
     desc = (c['name'] + (f' ({c["actor"]})' if c.get('actor') else '') + ' on Armory.Reel: '
             + (', '.join(w['name'] for w in ws) if ws else 'weapons coming soon') + '.')
-    page(f'characters/{c["slug"]}/index.html', f'{c["name"]}: weapons and films{SUFFIX}', desc, main, 'characters')
+    page(f'characters/{c["slug"]}/index.html', f'{c["name"]}: weapons and films{SUFFIX}', desc, main, 'characters',
+         gallery_tail(photos, videos, R) if gal else '')
 
 
 # ---------- list pages ----------
