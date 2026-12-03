@@ -27,5 +27,9 @@
   {"slug": "anakin-skywalker", "name": "Anakin Skywalker", "photo": "anakinskywalker", "actor": "Hayden Christensen", "imdb": "nm0159789", "films": ["attack-of-the-clones", "revenge-of-the-sith"]},
   {"slug": "obi-wan-kenobi", "name": "Obi-Wan Kenobi", "photo": "obiwan", "actor": "Ewan McGregor", "imdb": "nm0000191", "films": ["the-phantom-menace", "attack-of-the-clones", "revenge-of-the-sith"]},
   {"slug": "qui-gon-jinn", "name": "Qui-Gon Jinn", "photo": "quigonjin", "actor": "Liam Neeson", "imdb": "nm0000553", "films": ["the-phantom-menace"]},
-  {"slug": "stormtroopers", "name": "Stormtroopers", "photo": "stormtroopers", "note": "The Empire’s foot soldiers", "films": ["star-wars", "the-empire-strikes-back", "return-of-the-jedi"]}
+  {"slug": "stormtroopers", "name": "Stormtroopers", "photo": "stormtroopers", "note": "The Empire’s foot soldiers", "films": ["star-wars", "the-empire-strikes-back", "return-of-the-jedi"]},
+  {"slug": "sarah-connor", "name": "Sarah Connor", "photo": "sarahconnor", "actor": "Linda Hamilton", "imdb": "nm0000157", "films": ["terminator-2"]},
+  {"slug": "t-800-t2", "name": "The T-800 (T2)", "photo": "terminator2", "actor": "Arnold Schwarzenegger", "imdb": "nm0000216", "films": ["terminator-2"], "category": "machines"},
+  {"slug": "blain", "name": "Blain", "photo": "blain", "actor": "Jesse Ventura", "imdb": "nm0001818", "films": ["predator"]},
+  {"slug": "mac", "name": "Mac", "photo": "mac", "actor": "Bill Duke", "imdb": "nm0004886", "films": ["predator"]}
 ]
