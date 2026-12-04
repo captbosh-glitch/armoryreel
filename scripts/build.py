@@ -686,7 +686,7 @@ def unused_images():
     for folder in ['photos', 'weapons', 'posters', 'characters', 'gallery']:
         for p in sorted((ROOT / 'assets' / folder).rglob('*')):
             rel = p.relative_to(ROOT / 'assets').as_posix()
-            if p.is_file() and p.suffix.lower() in ('.jpg', '.jpeg', '.png', '.webp') and rel not in used and rel not in SITE.get('not_used', []):
+            if p.is_file() and p.suffix.lower() in ('.jpg', '.jpeg', '.png', '.webp', '.gif') and rel not in used and rel not in SITE.get('not_used', []):
                 out.append(rel)
     return out
 
