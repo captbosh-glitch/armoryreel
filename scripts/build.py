@@ -43,6 +43,7 @@ CATS, FILMS, CHARS, WEAPONS, SITE = load('categories'), load('films'), load('cha
 def _az(s):
     return re.sub(r'^(the|a) ', '', re.sub(r'[^a-z0-9 ]', '', s.lower()))
 FILMS.sort(key=lambda f: (_az(f['series']), f['year']) if f.get('series') else (_az(f['title']), 0))
+CHARS.sort(key=lambda c: _az(c['name']))   # characters A-Z the same way
 GENRES = load('genres')   # films have a genre; weapons (and living-weapon characters) have a category
 CAT = {c['slug']: c for c in CATS}
 GENRE = {g['slug']: g for g in GENRES}
