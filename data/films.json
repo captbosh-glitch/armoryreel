@@ -64,6 +64,7 @@
   {"slug": "the-texas-chain-saw-massacre", "title": "The Texas Chain Saw Massacre", "year": 1974, "genre": "horror", "poster": "texaschainsawmassacre", "imdb": "tt0072271"},
   {"slug": "the-shining", "title": "The Shining", "year": 1980, "genre": "horror", "poster": "shining", "imdb": "tt0081505"},
   {"slug": "a-nightmare-on-elm-street", "title": "A Nightmare on Elm Street", "year": 1984, "genre": "horror", "poster": "nightmareonelmstreet", "imdb": "tt0087800"},
+  {"slug": "freddy-vs-jason", "title": "Freddy vs. Jason", "year": 2003, "genre": "horror", "poster": "freddyvsjason", "imdb": "tt0329101"},
   {"slug": "friday-the-13th-part-iii", "title": "Friday the 13th Part III", "year": 1982, "genre": "horror", "poster": "friday13", "imdb": "tt0083972"},
   {"slug": "evil-dead-ii", "title": "Evil Dead II", "year": 1987, "genre": "horror", "poster": "evildead2", "imdb": "tt0092991"}
 ]
