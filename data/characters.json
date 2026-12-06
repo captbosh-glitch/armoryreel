@@ -41,5 +41,7 @@
   {"slug": "jason-voorhees", "name": "Jason Voorhees", "photo": "jason", "actor": "Richard Brooker", "imdb": "nm0111777", "films": ["friday-the-13th-part-iii", "freddy-vs-jason"], "gallery": {"dir": "friday13", "photos": [], "videos": [{"cap": "Shelly’s prank mask, and how Jason gets it", "meta": "Film clip · JoBlo Horror 4K", "dur": "5:03", "yt": "wLZYxqi3xJY"}, {"cap": "Jason returns", "meta": "Film clip · Movieclips", "dur": "2:07", "yt": "8d3LDYM0GF4"}, {"cap": "Chris tries to escape Jason", "meta": "Film clip · Binge Society", "dur": "3:22", "yt": "t1jW0kK1HzI"}]}},
   {"slug": "chris-higgins", "name": "Chris Higgins", "photo": "chrishiggins", "actor": "Dana Kimmell", "imdb": "nm0454011", "films": ["friday-the-13th-part-iii"]},
   {"slug": "shelly", "name": "Shelly", "photo": "shelly", "actor": "Larry Zerner", "imdb": "nm0955094", "films": ["friday-the-13th-part-iii"]},
-  {"slug": "anton-chigurh", "name": "Anton Chigurh", "photo": "chigur", "actor": "Javier Bardem", "imdb": "nm0000849", "films": ["no-country-for-old-men"]}
+  {"slug": "anton-chigurh", "name": "Anton Chigurh", "photo": "chigur", "actor": "Javier Bardem", "imdb": "nm0000849", "films": ["no-country-for-old-men"]},
+  {"slug": "carson-wells", "name": "Carson Wells", "photo": "carsonwells", "actor": "Woody Harrelson", "imdb": "nm0000437", "films": ["no-country-for-old-men"], "gallery": {"videos": [{"cap": "Wells and Chigurh in the hotel room", "meta": "Film clip · W&H", "dur": "4:55", "yt": "nJxgv1IW02o"}]}},
+  {"slug": "ed-tom-bell", "name": "Ed Tom Bell", "photo": "edtombell", "actor": "Tommy Lee Jones", "imdb": "nm0000169", "films": ["no-country-for-old-men"]}
 ]
