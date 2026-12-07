@@ -135,7 +135,7 @@
   },
   {
     "slug": "mp5", "art": "mp5", "name": "MP5", "title_lines": ["MP5"],
-    "category": "firearms", "type": "Submachine gun", "films": ["die-hard", "rambo-first-blood-part-ii", "predator", "predator-2", "terminator-2", "john-wick", "john-wick-chapter-2", "john-wick-chapter-3-parabellum"],
+    "category": "firearms", "type": "Submachine gun", "films": ["die-hard", "rambo-first-blood-part-ii", "predator", "predator-2", "terminator-2"],
     "carriers": ["grubers-crew", "john-mcclane", "john-rambo", "dutchs-team", "swat-team", "t-1000"],
     "lede": "The submachine gun of Gruber’s crew in Die Hard (1988).",
     "tags": ["Firearms", "Submachine gun", "Gruber’s crew"],
