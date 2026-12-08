@@ -124,7 +124,8 @@
         {"f": "beretta1.jpg", "cap": "McClane gets the drop on one of Gruber’s men", "meta": "Film still"},
         {"f": "beretta2.jpg", "cap": "McClane checks around a door, Beretta ready", "meta": "Film still"},
         {"f": "beretta3.jpg", "cap": "Hurt but still aiming", "meta": "Film still"},
-        {"f": "beretta1.jpg", "dir": "terminator2", "film": "terminator-2", "cap": "The T-1000 draws a police officer’s Beretta", "meta": "Film still"}
+        {"f": "beretta1.jpg", "dir": "terminator2", "film": "terminator-2", "cap": "The T-1000 draws a police officer’s Beretta", "meta": "Film still"},
+        {"f": "beretta1.jpg", "dir": "johnwick", "film": "john-wick", "cap": "Gregori draws his Beretta", "meta": "Film still"}
       ],
       "videos": [
         {"cap": "Welcome to the party, pal", "meta": "Film clip · Movieclips", "dur": "2:41", "yt": "I6wRZCV7naE"},
