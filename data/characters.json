@@ -55,5 +55,5 @@
   {"slug": "chief", "name": "Chief", "photo": "chief", "actor": "Don Shanks", "imdb": "nm0788213", "films": ["revenge-of-the-ninja"], "gallery": {"videos": [{"cap": "Cho vs. the Robbers", "meta": "Film clip · Amazon MGM Studios", "dur": "2:29", "yt": "ft3vK8Ytwn0"}]}},
   {"slug": "kane-osaki", "name": "Kane Osaki", "photo": "kane", "actor": "Kane Kosugi", "imdb": "nm0467559", "films": ["revenge-of-the-ninja"], "gallery": {"videos": [{"cap": "Kane Fights Off His Bullies", "meta": "Film clip · Amazon MGM Studios", "dur": "2:08", "yt": "xTg4qraxT80"}]}},
   {"slug": "dave-hatcher", "name": "Dave Hatcher", "photo": "davehatcher", "actor": "Keith Vitali", "imdb": "nm0899918", "films": ["revenge-of-the-ninja"]},
-  {"slug": "ninja-clan", "name": "The ninja clan", "photo": "ninjaclan", "note": "The ninjas who attack Cho’s family", "films": ["revenge-of-the-ninja"]}
+  {"slug": "ninja-clan", "name": "The ninja clan", "photo": "ninjas", "note": "The ninjas who attack Cho’s family", "films": ["revenge-of-the-ninja"]}
 ]
