@@ -48,5 +48,12 @@
   {"slug": "viggo-tarasov", "name": "Viggo Tarasov", "photo": "viggo", "actor": "Michael Nyqvist", "imdb": "nm0638824", "films": ["john-wick"], "gallery": {"videos": [{"cap": "Just You and Me: Wick and Viggo at the docks", "meta": "Film clip · Movieclips", "dur": "2:59", "yt": "L5SM0HY5-vw"}]}},
   {"slug": "iosef-tarasov", "name": "Iosef Tarasov", "photo": "iosef", "actor": "Alfie Allen", "imdb": "nm0654295", "films": ["john-wick"], "gallery": {"videos": [{"cap": "The Red Circle, from Iosef in the pool to his escape", "meta": "Film clip · JoBlo Action 4K", "dur": "9:49", "yt": "t4vrTPSQ_R4"}]}},
   {"slug": "marcus", "name": "Marcus", "photo": "marcus", "actor": "Willem Dafoe", "imdb": "nm0000353", "films": ["john-wick"]},
-  {"slug": "ms-perkins", "name": "Ms. Perkins", "photo": "msperkins", "actor": "Adrianne Palicki", "imdb": "nm1597316", "films": ["john-wick"]}
+  {"slug": "ms-perkins", "name": "Ms. Perkins", "photo": "msperkins", "actor": "Adrianne Palicki", "imdb": "nm1597316", "films": ["john-wick"]},
+  {"slug": "cho-osaki", "name": "Cho Osaki", "photo": "cho", "actor": "Sho Kosugi", "imdb": "nm0467563", "films": ["revenge-of-the-ninja"], "gallery": {"videos": [{"cap": "Fight at the Park", "meta": "Film clip · Amazon MGM Studios", "dur": "3:42", "yt": "JQ2QpfqjpyA"}]}},
+  {"slug": "braden", "name": "Braden", "photo": "braden", "actor": "Arthur Roberts", "imdb": "nm0730838", "films": ["revenge-of-the-ninja"], "gallery": {"videos": [{"cap": "The silver-masked ninja", "meta": "Film clip · IgaNinja8021", "dur": "1:32", "yt": "_4SOQtnbdYg"}]}},
+  {"slug": "caifano", "name": "Caifano", "photo": "caifano", "actor": "Mario Gallo", "imdb": "nm0002869", "films": ["revenge-of-the-ninja"]},
+  {"slug": "chief", "name": "Chief", "photo": "chief", "actor": "Don Shanks", "imdb": "nm0788213", "films": ["revenge-of-the-ninja"], "gallery": {"videos": [{"cap": "Cho vs. the Robbers", "meta": "Film clip · Amazon MGM Studios", "dur": "2:29", "yt": "ft3vK8Ytwn0"}]}},
+  {"slug": "kane-osaki", "name": "Kane Osaki", "photo": "kane", "actor": "Kane Kosugi", "imdb": "nm0467559", "films": ["revenge-of-the-ninja"], "gallery": {"videos": [{"cap": "Kane Fights Off His Bullies", "meta": "Film clip · Amazon MGM Studios", "dur": "2:08", "yt": "xTg4qraxT80"}]}},
+  {"slug": "dave-hatcher", "name": "Dave Hatcher", "photo": "davehatcher", "actor": "Keith Vitali", "imdb": "nm0899918", "films": ["revenge-of-the-ninja"]},
+  {"slug": "ninja-clan", "name": "The ninja clan", "photo": "ninjaclan", "note": "The ninjas who attack Cho’s family", "films": ["revenge-of-the-ninja"]}
 ]
