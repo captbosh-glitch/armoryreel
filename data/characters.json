@@ -28,7 +28,7 @@
   {"slug": "obi-wan-kenobi", "name": "Obi-Wan Kenobi", "photo": "obiwan", "actor": "Ewan McGregor", "imdb": "nm0000191", "films": ["the-phantom-menace", "attack-of-the-clones", "revenge-of-the-sith"]},
   {"slug": "qui-gon-jinn", "name": "Qui-Gon Jinn", "photo": "quigonjin", "actor": "Liam Neeson", "imdb": "nm0000553", "films": ["the-phantom-menace"]},
   {"slug": "stormtroopers", "name": "Stormtroopers", "photo": "stormtroopers", "note": "The Empire’s foot soldiers", "films": ["star-wars", "the-empire-strikes-back", "return-of-the-jedi"]},
-  {"slug": "sarah-connor", "name": "Sarah Connor", "photo": "sarahconnor", "actor": "Linda Hamilton", "imdb": "nm0000157", "films": ["terminator-2"]},
+  {"slug": "sarah-connor", "name": "Sarah Connor", "photo": "sarahconnor", "actor": "Linda Hamilton", "imdb": "nm0000157", "films": ["the-terminator", "terminator-2"]},
   {"slug": "t-800-t2", "name": "The T-800 (T2)", "photo": "terminator2", "actor": "Arnold Schwarzenegger", "imdb": "nm0000216", "films": ["terminator-2"], "category": "machines", "gallery": {"dir": "terminator2", "photos": [{"f": "t8002.jpg", "cap": "Half his face gone, the red eye shows through", "meta": "Film still"}, {"f": "t8001.jpg", "cap": "T-800 endoskeletons in the future war that opens the film", "meta": "Film still"}], "videos": [{"cap": "“Trust me”: the T-800 at Cyberdyne", "meta": "Film clip · Flashback FM", "dur": "3:35", "yt": "41J1nbFABgk"}, {"cap": "The canal chase", "meta": "Film clip · W&H", "dur": "2:47", "yt": "v-n_rpR_cZc"}]}},
   {"slug": "blain", "name": "Blain", "photo": "blain", "actor": "Jesse Ventura", "imdb": "nm0001818", "films": ["predator"]},
   {"slug": "mac", "name": "Mac", "photo": "mac", "actor": "Bill Duke", "imdb": "nm0004886", "films": ["predator"]},
@@ -60,5 +60,7 @@
   {"slug": "budd", "name": "Budd", "photo": "budd", "actor": "Michael Madsen", "imdb": "nm0000514", "films": ["kill-bill-vol-1", "kill-bill-vol-2"]},
   {"slug": "elle-driver", "name": "Elle Driver", "photo": "elledriver", "actor": "Daryl Hannah", "imdb": "nm0000435", "films": ["kill-bill-vol-1", "kill-bill-vol-2"], "gallery": {"videos": [{"film": "kill-bill-vol-2", "cap": "Elle, Budd and the black mamba", "meta": "Film clip · Movieclips", "dur": "2:43", "yt": "QsaG8rJGlyQ"}]}},
   {"slug": "karen-kim", "name": "Karen Kim", "photo": "karenkim", "actor": "Helen Kim", "imdb": "nm0963201", "films": ["kill-bill-vol-2"]},
-  {"slug": "pai-mei", "name": "Pai Mei", "photo": "paimei", "actor": "Gordon Liu", "imdb": "nm0514904", "films": ["kill-bill-vol-2"], "gallery": {"videos": [{"film": "kill-bill-vol-2", "cap": "The Bride’s first lesson from Pai Mei", "meta": "Film clip · Movieclips", "dur": "2:43", "yt": "ETTsJggQl3I"}]}}
+  {"slug": "pai-mei", "name": "Pai Mei", "photo": "paimei", "actor": "Gordon Liu", "imdb": "nm0514904", "films": ["kill-bill-vol-2"], "gallery": {"videos": [{"film": "kill-bill-vol-2", "cap": "The Bride’s first lesson from Pai Mei", "meta": "Film clip · Movieclips", "dur": "2:43", "yt": "ETTsJggQl3I"}]}},
+  {"slug": "kyle-reese", "name": "Kyle Reese", "photo": "kylereese", "actor": "Michael Biehn", "imdb": "nm0000299", "films": ["the-terminator"]},
+  {"slug": "t-800-endoskeletons", "name": "T-800 Endoskeletons", "photo": "t800", "note": "Skynet’s foot soldiers in the future war", "films": ["terminator-2"], "category": "machines", "gallery": {"dir": "terminator2", "photos": [{"f": "plasma4.jpg", "film": "terminator-2", "cap": "Red eyes on the battlefield", "meta": "Film still"}]}}
 ]
