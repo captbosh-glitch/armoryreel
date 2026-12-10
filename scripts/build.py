@@ -317,6 +317,22 @@ def build_home():
              for w in WEAPONS if ARTS[w['slug']]]
     feat = '\n      '.join(wcard(WEAPON[s], R) for s in SITE['featured_weapons'])
     films = '\n      '.join(film_card(FILM[s], R) for s in SITE['home_films'])
+    # same idea for the two grids: these cards show without JavaScript; with it, a fresh draw per visit from the
+    # templates. Films need a weapon on file to be drawn; featured weapons come from different films, never the hero.
+    feat_pool = ''.join(wcard(w, R).replace('<a ', f'<a data-film="{w["films"][0]}" ', 1) for w in WEAPONS if ARTS[w['slug']])
+    film_pool = ''.join(film_card(f, R) for f in FILMS if W_BY_FILM[f['slug']])
+    shuffle = '''<script>(function(){
+    function draw(grid, ok) {
+      var el = document.querySelector(grid), n = el.children.length, cards = [].slice.call(document.querySelector(grid + '-pool').content.children), out = [];
+      for (var i = cards.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), c = cards[i]; cards[i] = cards[j]; cards[j] = c; }
+      cards.forEach(function(c){ if (out.length < n && ok(c)) out.push(c); });
+      if (out.length < n) return;
+      el.textContent = ''; out.forEach(function(c){ el.appendChild(document.importNode(c, true)); });
+    }
+    var hero = document.querySelector('.feature').getAttribute('href'), seen = {};
+    draw('.feat', function(c){ var f = c.getAttribute('data-film'); return c.getAttribute('href') !== hero && !seen[f] && (seen[f] = true); });
+    draw('.films', function(){ return true; });
+  })();</script>'''
     main = f'''<main id="home">
   <div class="hero"><div class="wrap">
     <div>
@@ -351,6 +367,9 @@ def build_home():
   {sec('Featured weapons', f'<div class="feat">{feat}</div>', '<a class="more" href="weapons/">See all</a>')}
 
   {sec('Follow the film', f'<div class="films">{films}</div>', f'<a class="more" href="films/">All {len(FILMS)} films</a>')}
+  <template class="feat-pool">{feat_pool}</template>
+  <template class="films-pool">{film_pool}</template>
+  {shuffle}
 </main>'''
     # links to the old one-page site (#detail/glaive) still land on the weapon
     old = {'m41a': 'm41a', 'blaster': 'hans-blaster', 'glaive': 'glaive'}

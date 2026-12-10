@@ -6,7 +6,8 @@ Live at https://captbosh-glitch.github.io/armoryreel/ (noindexed for now).
 ## How it's built
 
 - `data/*.json` holds the content: `weapons`, `films`, `characters`, `categories`, and `site`
-  (the home page's hero weapon, featured weapons and films).
+  (the home page's hero weapon, featured weapons and films). With JavaScript on, the home page
+  draws all three at random on each visit; `site` sets how many show and what shows without it.
 - `python3 scripts/build.py` writes every page: `index.html` plus `weapons/`, `films/`,
   `characters/` and `categories/`. Don't edit those by hand; edit `data/` and rebuild.
 - `assets/site.css` and `assets/site.js` are shared by every page.
