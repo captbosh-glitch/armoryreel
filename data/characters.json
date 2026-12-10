@@ -62,5 +62,10 @@
   {"slug": "karen-kim", "name": "Karen Kim", "photo": "karenkim", "actor": "Helen Kim", "imdb": "nm0963201", "films": ["kill-bill-vol-2"]},
   {"slug": "pai-mei", "name": "Pai Mei", "photo": "paimei", "actor": "Gordon Liu", "imdb": "nm0514904", "films": ["kill-bill-vol-2"], "gallery": {"videos": [{"film": "kill-bill-vol-2", "cap": "The Bride’s first lesson from Pai Mei", "meta": "Film clip · Movieclips", "dur": "2:43", "yt": "ETTsJggQl3I"}]}},
   {"slug": "kyle-reese", "name": "Kyle Reese", "photo": "kylereese", "actor": "Michael Biehn", "imdb": "nm0000299", "films": ["the-terminator"]},
-  {"slug": "t-800-endoskeletons", "name": "T-800 Endoskeletons", "photo": "t800", "note": "Skynet’s foot soldiers in the future war", "films": ["terminator-2"], "category": "machines", "gallery": {"dir": "terminator2", "photos": [{"f": "plasma4.jpg", "film": "terminator-2", "cap": "Red eyes on the battlefield", "meta": "Film still"}]}}
+  {"slug": "t-800-endoskeletons", "name": "T-800 Endoskeletons", "photo": "t800", "note": "Skynet’s foot soldiers in the future war", "films": ["terminator-2"], "category": "machines", "gallery": {"dir": "terminator2", "photos": [{"f": "plasma4.jpg", "film": "terminator-2", "cap": "Red eyes on the battlefield", "meta": "Film still"}]}},
+  {"slug": "vasquez", "name": "Vasquez", "photo": "vasquez", "actor": "Jenette Goldstein", "imdb": "nm0001280", "films": ["aliens"]},
+  {"slug": "drake", "name": "Drake", "photo": "drake", "actor": "Mark Rolston", "imdb": "nm0001679", "films": ["aliens"]},
+  {"slug": "gorman", "name": "Gorman", "photo": "gorman", "actor": "William Hope", "imdb": "nm0394054", "films": ["aliens"]},
+  {"slug": "frost", "name": "Frost", "photo": "frost", "actor": "Ricco Ross", "imdb": "nm0743768", "films": ["aliens"]},
+  {"slug": "bishop", "name": "Bishop", "photo": "bishop", "actor": "Lance Henriksen", "imdb": "nm0000448", "films": ["aliens"]}
 ]
