@@ -67,5 +67,11 @@
   {"slug": "drake", "name": "Drake", "photo": "drake", "actor": "Mark Rolston", "imdb": "nm0001679", "films": ["aliens"]},
   {"slug": "gorman", "name": "Gorman", "photo": "gorman", "actor": "William Hope", "imdb": "nm0394054", "films": ["aliens"]},
   {"slug": "frost", "name": "Frost", "photo": "frost", "actor": "Ricco Ross", "imdb": "nm0743768", "films": ["aliens"]},
-  {"slug": "bishop", "name": "Bishop", "photo": "bishop", "actor": "Lance Henriksen", "imdb": "nm0000448", "films": ["aliens"]}
+  {"slug": "bishop", "name": "Bishop", "photo": "bishop", "actor": "Lance Henriksen", "imdb": "nm0000448", "films": ["aliens"]},
+  {"slug": "dutch", "name": "Dutch", "photo": "dutch", "actor": "Arnold Schwarzenegger", "imdb": "nm0000216", "films": ["predator"], "gallery": {"dir": "predator", "photos": [{"f": "dutchmachete3.jpg", "cap": "Dutch builds his trap, with a smaller knife close by", "meta": "Film still"}], "videos": [{"cap": "Dutch builds his bow and traps", "meta": "Film clip · CineRemastered", "dur": "3:58", "yt": "GdfGLbWHU74"}]}},
+  {"slug": "dillon", "name": "Dillon", "photo": "dillon", "actor": "Carl Weathers", "imdb": "nm0001835", "films": ["predator"]},
+  {"slug": "billy", "name": "Billy", "photo": "billy", "actor": "Sonny Landham", "imdb": "nm0484739", "films": ["predator"]},
+  {"slug": "poncho", "name": "Poncho", "photo": "poncho", "actor": "Richard Chaves", "imdb": "nm0154520", "films": ["predator"], "gallery": {"dir": "predator", "photos": [{"f": "mp52.jpg", "cap": "Poncho with his grenade launcher", "meta": "Film still"}], "videos": []}},
+  {"slug": "hawkins", "name": "Hawkins", "photo": "hawkins", "actor": "Shane Black", "imdb": "nm0000948", "films": ["predator"]},
+  {"slug": "the-predator", "name": "The Predator", "photo": "predator", "actor": "Kevin Peter Hall", "imdb": "nm0001310", "films": ["predator"]}
 ]
