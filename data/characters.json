@@ -90,5 +90,9 @@
   {"slug": "lee", "name": "Lee", "photo": "lee", "actor": "Bruce Lee", "imdb": "nm0000045", "films": ["enter-the-dragon"]},
   {"slug": "han", "name": "Han", "photo": "han", "actor": "Shih Kien", "imdb": "nm0793384", "films": ["enter-the-dragon"]},
   {"slug": "billy-lo", "name": "Billy Lo", "photo": "billylo", "actor": "Bruce Lee", "imdb": "nm0000045", "films": ["game-of-death"]},
-  {"slug": "pasqual", "name": "Pasqual", "photo": "pasqual", "actor": "Dan Inosanto", "imdb": "nm0409261", "films": ["game-of-death"]}
+  {"slug": "pasqual", "name": "Pasqual", "photo": "pasqual", "actor": "Dan Inosanto", "imdb": "nm0409261", "films": ["game-of-death"]},
+  {"slug": "venkman", "name": "Peter Venkman", "photo": "venkman", "actor": "Bill Murray", "imdb": "nm0000195", "films": ["ghostbusters"]},
+  {"slug": "ray", "name": "Ray Stantz", "photo": "ray", "actor": "Dan Aykroyd", "imdb": "nm0000101", "films": ["ghostbusters"]},
+  {"slug": "egon", "name": "Egon Spengler", "photo": "egon", "actor": "Harold Ramis", "imdb": "nm0000601", "films": ["ghostbusters"]},
+  {"slug": "winston", "name": "Winston Zeddemore", "photo": "winston", "actor": "Ernie Hudson", "imdb": "nm0001368", "films": ["ghostbusters"]}
 ]
