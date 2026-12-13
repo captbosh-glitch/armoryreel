@@ -94,5 +94,11 @@
   {"slug": "venkman", "name": "Peter Venkman", "photo": "venkman", "actor": "Bill Murray", "imdb": "nm0000195", "films": ["ghostbusters"]},
   {"slug": "ray", "name": "Ray Stantz", "photo": "ray", "actor": "Dan Aykroyd", "imdb": "nm0000101", "films": ["ghostbusters"]},
   {"slug": "egon", "name": "Egon Spengler", "photo": "egon", "actor": "Harold Ramis", "imdb": "nm0000601", "films": ["ghostbusters"]},
-  {"slug": "winston", "name": "Winston Zeddemore", "photo": "winston", "actor": "Ernie Hudson", "imdb": "nm0001368", "films": ["ghostbusters"]}
+  {"slug": "winston", "name": "Winston Zeddemore", "photo": "winston", "actor": "Ernie Hudson", "imdb": "nm0001368", "films": ["ghostbusters"]},
+  {"slug": "neo", "name": "Neo", "photo": "neo", "actor": "Keanu Reeves", "imdb": "nm0000206", "films": ["the-matrix"]},
+  {"slug": "trinity", "name": "Trinity", "photo": "trinity", "actor": "Carrie-Anne Moss", "imdb": "nm0005251", "films": ["the-matrix"], "gallery": {"dir": "matrix", "photos": [{"f": "beretta3.jpg", "film": "the-matrix", "dir": "matrix", "cap": "Trinity with a Beretta in each hand", "meta": "Film still"}, {"f": "beretta4.jpg", "film": "the-matrix", "dir": "matrix", "cap": "Trinity takes aim at the hotel", "meta": "Film still"}, {"f": "beretta2.jpg", "film": "the-matrix", "dir": "matrix", "cap": "Trinity on the rooftop", "meta": "Film still"}], "videos": []}},
+  {"slug": "morpheus", "name": "Morpheus", "photo": "morpheus", "actor": "Laurence Fishburne", "imdb": "nm0000401", "films": ["the-matrix"]},
+  {"slug": "agent-smith", "name": "Agent Smith", "photo": "agentsmith", "actor": "Hugo Weaving", "imdb": "nm0915989", "films": ["the-matrix"]},
+  {"slug": "apoc", "name": "Apoc", "photo": "apoc", "actor": "Julian Arahanga", "imdb": "nm0032810", "films": ["the-matrix"]},
+  {"slug": "switch", "name": "Switch", "photo": "switch", "actor": "Belinda McClory", "imdb": "nm0565883", "films": ["the-matrix"]}
 ]
