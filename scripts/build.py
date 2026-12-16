@@ -592,6 +592,15 @@ def build_char(c):
 
 
 # ---------- list pages ----------
+def az(rows):
+    """A to Z by name, skipping a leading "The" and punctuation, with numbers in counting order (M60 before M134)."""
+    def key(x):
+        name = re.sub(r'^the\s+', '', re.sub(r"[’']s?\b|[’'&.]", '', x['name'].lower()))  # Bill's before Billy's; H&K with HK
+        name = re.sub(r'(?<=[a-z])-(?=\d)', '', name).replace('-', ' ')
+        return [(0, int(s), '') if s.isdigit() else (1, 0, s) for s in re.findall(r'\d+|[^\d\s]+', name)]
+    return sorted(rows, key=key)
+
+
 def phead(crumbs, title, lede):
     return f'''<div class="phead"><div class="wrap">
     <div class="crumbs">{crumbs}</div>
@@ -620,22 +629,24 @@ def build_lists():
         return ''.join(out)
 
     nfilms = len({f for w in WEAPONS for f in w['films']})
-    lede = f'{plural(len(WEAPONS), "weapon")} from {plural(nfilms, "film")}, by category.'
+    lede = f'{plural(len(WEAPONS), "weapon")} from {plural(nfilms, "film")}, A to Z in each category.'
+    jump = ''.join(f'<a class="tag" href="#{c["slug"]}">{esc(c["name"])}</a>' for c in CATS if any(w['category'] == c['slug'] for w in WEAPONS))
+    jump = f'<nav class="tags jump" aria-label="Weapon categories">{jump}</nav>'
     list_page('weapons/index.html', f'All weapons{SUFFIX}', f'Every weapon on Armory.Reel: {lede}', 'weapons',
-              home + 'Weapons', 'Weapons', lede, grouped(WEAPONS, wcard, 'cards3', CATS, 'category', True))
+              home + 'Weapons', 'Weapons', lede, jump + grouped(az(WEAPONS), wcard, 'cards3', CATS, 'category', True))
     list_page('films/index.html', f'All films{SUFFIX}', f'{len(FILMS)} films on Armory.Reel, from Seven Samurai to Dune, and the weapons in them.', 'films',
               home + 'Films', 'Films', f'{len(FILMS)} films, from Seven Samurai to Dune, by genre.', grouped(FILMS, film_card, 'films', GENRES, 'genre', False))
-    lede = f'{plural(len(CHARS), "character")} and the weapons they carry.'
+    lede = f'{plural(len(CHARS), "character")} and the weapons they carry, A to Z.'
     list_page('characters/index.html', f'All characters{SUFFIX}', f'{lede[0].upper()}{lede[1:]}', 'characters',
-              home + 'Characters', 'Characters', lede, f'<div class="chars">{"".join(char_card(c, R) for c in CHARS)}</div>')
+              home + 'Characters', 'Characters', lede, f'<div class="chars">{"".join(char_card(c, R) for c in az(CHARS))}</div>')
     list_page('categories/index.html', f'Categories{SUFFIX}',
               'Browse movie weapons by category: firearms, sci-fi, blades, fantasy, bows, horror, living weapons and machines.', 'categories',
               home + 'Categories', 'Categories', 'Eight ways in, from screen firearms to living weapons.', f'<div class="cats">\n      {cat_cards(R)}\n    </div>')
 
     R = '../../'
     for c in CATS:
-        ws = [w for w in WEAPONS if w['category'] == c['slug']]
-        cs = [x for x in CHARS if x.get('category') == c['slug']]
+        ws = [w for w in az(WEAPONS) if w['category'] == c['slug']]
+        cs = [x for x in az(CHARS) if x.get('category') == c['slug']]
         fs = [f for f in FILMS if any(w['category'] == c['slug'] for w in W_BY_FILM[f['slug']])]
         parts = []
         if ws:
