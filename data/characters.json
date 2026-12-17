@@ -116,5 +116,9 @@
   {"slug": "the-skull", "name": "The Skull", "photo": "skull", "actor": "Geno Silva", "imdb": "nm0798316", "films": ["scarface"]},
   {"slug": "hector", "name": "Hector the Toad", "photo": "hector", "actor": "Al Israel", "imdb": "nm0411436", "films": ["scarface"]},
   {"slug": "marta", "name": "Marta", "photo": "marta", "actor": "Barbra Perez", "imdb": "nm0673450", "films": ["scarface"]},
-  {"slug": "chi-chi", "name": "Chi Chi", "photo": "chichi", "actor": "Angel Salazar", "imdb": "nm0757774", "films": ["scarface"]}
+  {"slug": "chi-chi", "name": "Chi Chi", "photo": "chichi", "actor": "Angel Salazar", "imdb": "nm0757774", "films": ["scarface"]},
+  {"slug": "harry-callahan", "name": "Harry Callahan", "photo": "harrycallahan", "actor": "Clint Eastwood", "imdb": "nm0000142", "films": ["dirty-harry"]},
+  {"slug": "scorpio", "name": "Scorpio", "photo": "scorpio", "actor": "Andrew Robinson", "imdb": "nm0732367", "films": ["dirty-harry"]},
+  {"slug": "chico-gonzalez", "name": "Chico Gonzalez", "photo": "chico", "actor": "Reni Santoni", "imdb": "nm0763858", "films": ["dirty-harry"]},
+  {"slug": "bank-robber", "name": "The Bank Robber", "photo": "bankrobber", "actor": "Albert Popwell", "imdb": "nm0691620", "films": ["dirty-harry"]}
 ]
