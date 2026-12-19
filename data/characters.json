@@ -120,5 +120,12 @@
   {"slug": "harry-callahan", "name": "Harry Callahan", "photo": "harrycallahan", "actor": "Clint Eastwood", "imdb": "nm0000142", "films": ["dirty-harry"]},
   {"slug": "scorpio", "name": "Scorpio", "photo": "scorpio", "actor": "Andrew Robinson", "imdb": "nm0732367", "films": ["dirty-harry"]},
   {"slug": "chico-gonzalez", "name": "Chico Gonzalez", "photo": "chico", "actor": "Reni Santoni", "imdb": "nm0763858", "films": ["dirty-harry"]},
-  {"slug": "bank-robber", "name": "The Bank Robber", "photo": "bankrobber", "actor": "Albert Popwell", "imdb": "nm0691620", "films": ["dirty-harry"]}
+  {"slug": "bank-robber", "name": "The Bank Robber", "photo": "bankrobber", "actor": "Albert Popwell", "imdb": "nm0691620", "films": ["dirty-harry"]},
+  {"slug": "matt-hunter", "name": "Matt Hunter", "photo": "matthunter", "actor": "Chuck Norris", "imdb": "nm0001569", "films": ["invasion-usa"]},
+  {"slug": "rostov", "name": "Mikhail Rostov", "photo": "rostov", "actor": "Richard Lynch", "imdb": "nm0528433", "films": ["invasion-usa"]},
+  {"slug": "nikko", "name": "Nikko Kador", "photo": "nikko", "actor": "Alexander Zale", "imdb": "nm0952402", "films": ["invasion-usa"]},
+  {"slug": "dahlia-mcguire", "name": "Dahlia McGuire", "photo": "dahlia", "actor": "Melissa Prophet", "imdb": "nm0698697", "films": ["invasion-usa"]},
+  {"slug": "tomas", "name": "Tomas", "photo": "tomas", "actor": "Alex Colon", "imdb": "nm0173107", "films": ["invasion-usa"]},
+  {"slug": "mickey", "name": "Mickey", "photo": "mickey", "actor": "Billy Drago", "imdb": "nm0236711", "films": ["invasion-usa"]},
+  {"slug": "john-eagle", "name": "John Eagle", "photo": "johneagle", "actor": "Dehl Berti", "imdb": "nm0078046", "films": ["invasion-usa"]}
 ]
