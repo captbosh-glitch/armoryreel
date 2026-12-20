@@ -127,5 +127,15 @@
   {"slug": "dahlia-mcguire", "name": "Dahlia McGuire", "photo": "dahlia", "actor": "Melissa Prophet", "imdb": "nm0698697", "films": ["invasion-usa"]},
   {"slug": "tomas", "name": "Tomas", "photo": "tomas", "actor": "Alex Colon", "imdb": "nm0173107", "films": ["invasion-usa"]},
   {"slug": "mickey", "name": "Mickey", "photo": "mickey", "actor": "Billy Drago", "imdb": "nm0236711", "films": ["invasion-usa"]},
-  {"slug": "john-eagle", "name": "John Eagle", "photo": "johneagle", "actor": "Dehl Berti", "imdb": "nm0078046", "films": ["invasion-usa"]}
+  {"slug": "john-eagle", "name": "John Eagle", "photo": "johneagle", "actor": "Dehl Berti", "imdb": "nm0078046", "films": ["invasion-usa"]},
+  {"slug": "jj-mcquade", "name": "J.J. McQuade", "photo": "lonewolfmcquade", "actor": "Chuck Norris", "imdb": "nm0001569", "films": ["lone-wolf-mcquade"]},
+  {"slug": "rawley-wilkes", "name": "Rawley Wilkes", "photo": "rawleywilkes", "actor": "David Carradine", "imdb": "nm0001016", "films": ["lone-wolf-mcquade"]},
+  {"slug": "lola-richardson", "name": "Lola Richardson", "photo": "lola", "actor": "Barbara Carrera", "imdb": "nm0000324", "films": ["lone-wolf-mcquade"]},
+  {"slug": "kayo-ramos", "name": "Kayo Ramos", "photo": "kayo", "actor": "Robert Beltran", "imdb": "nm0000296", "films": ["lone-wolf-mcquade"]},
+  {"slug": "marcus-jackson", "name": "Marcus Jackson", "photo": "marcusjackson", "actor": "Leon Isaac Kennedy", "imdb": "nm0411531", "films": ["lone-wolf-mcquade"]},
+  {"slug": "dakota-brown", "name": "Dakota Brown", "photo": "dakota", "actor": "L.Q. Jones", "imdb": "nm0428618", "films": ["lone-wolf-mcquade"]},
+  {"slug": "sally-mcquade", "name": "Sally McQuade", "photo": "sally", "actor": "Dana Kimmell", "imdb": "nm0454011", "films": ["lone-wolf-mcquade"]},
+  {"slug": "snow", "name": "Snow", "photo": "snow", "actor": "William Sanderson", "imdb": "nm0761836", "films": ["lone-wolf-mcquade"]},
+  {"slug": "falcon", "name": "Falcon", "photo": "falcon", "actor": "Daniel Frishman", "imdb": "nm0295878", "films": ["lone-wolf-mcquade"]},
+  {"slug": "captain-tyler", "name": "Captain Tyler", "photo": "captaintyler", "actor": "R.G. Armstrong", "imdb": "nm0035866", "films": ["lone-wolf-mcquade"]}
 ]

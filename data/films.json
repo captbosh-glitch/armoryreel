@@ -17,6 +17,7 @@
   {"slug": "rambo", "title": "Rambo", "series": "Rambo", "year": 2008, "genre": "action", "poster": "rambo4", "imdb": "tt0462499"},
   {"slug": "rambo-last-blood", "title": "Rambo: Last Blood", "series": "Rambo", "year": 2019, "genre": "action", "poster": "rambo5", "imdb": "tt1206885"},
   {"slug": "commando", "title": "Commando", "year": 1985, "genre": "action", "poster": "commando", "imdb": "tt0088944"},
+  {"slug": "lone-wolf-mcquade", "title": "Lone Wolf McQuade", "year": 1983, "genre": "action", "poster": "lonewolfmcquade", "imdb": "tt0085862"},
   {"slug": "invasion-usa", "title": "Invasion U.S.A.", "year": 1985, "genre": "action", "poster": "invasionusa", "imdb": "tt0089348"},
   {"slug": "braveheart", "title": "Braveheart", "year": 1995, "genre": "action", "poster": "braveheart", "imdb": "tt0112573"},
   {"slug": "gladiator", "title": "Gladiator", "year": 2000, "genre": "action", "poster": "gladiator", "imdb": "tt0172495"},
