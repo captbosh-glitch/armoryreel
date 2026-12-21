@@ -165,6 +165,7 @@
   {"slug": "belloq", "name": "Belloq", "photo": "belloq", "actor": "Paul Freeman", "imdb": "nm0293550", "films": ["raiders-of-the-lost-ark"]},
   {"slug": "toht", "name": "Toht", "photo": "toht", "actor": "Ronald Lacey", "imdb": "nm0479951", "films": ["raiders-of-the-lost-ark"]},
   {"slug": "sallah", "name": "Sallah", "photo": "sallah", "actor": "John Rhys-Davies", "imdb": "nm0722636", "films": ["raiders-of-the-lost-ark"]},
+  {"slug": "marcus-brody", "name": "Marcus Brody", "photo": "marcusbrody", "actor": "Denholm Elliott", "imdb": "nm0001186", "films": ["raiders-of-the-lost-ark"]},
   {"slug": "colonel-dietrich", "name": "Colonel Dietrich", "photo": "coloneldietrich", "actor": "Wolf Kahler", "imdb": "nm0434759", "films": ["raiders-of-the-lost-ark"]},
   {"slug": "satipo", "name": "Satipo", "photo": "satipo", "actor": "Alfred Molina", "imdb": "nm0000547", "films": ["raiders-of-the-lost-ark"]},
   {"slug": "cairo-swordsman", "name": "Cairo Swordsman", "photo": "cairoswordsman", "actor": "Terry Richards", "imdb": "nm0724358", "films": ["raiders-of-the-lost-ark"]},
