@@ -151,5 +151,13 @@
   {"slug": "richard-thornburg", "name": "Richard Thornburg", "photo": "thornburg", "actor": "William Atherton", "imdb": "nm0040472", "films": ["die-hard"]},
   {"slug": "theo", "name": "Theo", "photo": "theo", "actor": "Clarence Gilyard Jr.", "imdb": "nm0319739", "films": ["die-hard"]},
   {"slug": "agent-johnson", "name": "Agent Johnson", "photo": "agentjohnson", "actor": "Robert Davi", "imdb": "nm0001108", "films": ["die-hard"]},
-  {"slug": "agent-johnson-no-relation", "name": "Agent Johnson (no relation)", "photo": "agentjohnson2", "actor": "Grand L. Bush", "imdb": "nm0005598", "films": ["die-hard"]}
+  {"slug": "agent-johnson-no-relation", "name": "Agent Johnson (no relation)", "photo": "agentjohnson2", "actor": "Grand L. Bush", "imdb": "nm0005598", "films": ["die-hard"]},
+  {"slug": "maximus", "name": "Maximus", "photo": "maximus", "actor": "Russell Crowe", "imdb": "nm0000128", "films": ["gladiator"]},
+  {"slug": "commodus", "name": "Commodus", "photo": "commodus", "actor": "Joaquin Phoenix", "imdb": "nm0001618", "films": ["gladiator"]},
+  {"slug": "lucilla", "name": "Lucilla", "photo": "lucilla", "actor": "Connie Nielsen", "imdb": "nm0001567", "films": ["gladiator"]},
+  {"slug": "proximo", "name": "Proximo", "photo": "proximo", "actor": "Oliver Reed", "imdb": "nm0001657", "films": ["gladiator"]},
+  {"slug": "juba", "name": "Juba", "photo": "juba", "actor": "Djimon Hounsou", "imdb": "nm0005023", "films": ["gladiator"]},
+  {"slug": "hagen", "name": "Hagen", "photo": "hagen", "actor": "Ralf Moeller", "imdb": "nm0005241", "films": ["gladiator"]},
+  {"slug": "quintus", "name": "Quintus", "photo": "quintus", "actor": "Tomas Arana", "imdb": "nm0032962", "films": ["gladiator"]},
+  {"slug": "tigris-of-gaul", "name": "Tigris of Gaul", "photo": "tigris", "actor": "Sven-Ole Thorsen", "imdb": "nm0861752", "films": ["gladiator"]}
 ]
