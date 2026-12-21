@@ -70,5 +70,6 @@
   {"slug": "freddy-vs-jason", "title": "Freddy vs. Jason", "year": 2003, "genre": "horror", "poster": "freddyvsjason", "imdb": "tt0329101"},
   {"slug": "friday-the-13th-part-iii", "title": "Friday the 13th Part III", "year": 1982, "genre": "horror", "poster": "friday13", "imdb": "tt0083972"},
   {"slug": "evil-dead-ii", "title": "Evil Dead II", "year": 1987, "genre": "horror", "poster": "evildead2", "imdb": "tt0092991"},
-  {"slug": "the-matrix", "title": "The Matrix", "year": 1999, "genre": "sci-fi", "poster": "matrix", "imdb": "tt0133093"}
+  {"slug": "the-matrix", "title": "The Matrix", "year": 1999, "genre": "sci-fi", "poster": "matrix", "imdb": "tt0133093"},
+  {"slug": "raiders-of-the-lost-ark", "title": "Raiders of the Lost Ark", "year": 1981, "genre": "action", "poster": "raidersofthelostark", "imdb": "tt0082971"}
 ]

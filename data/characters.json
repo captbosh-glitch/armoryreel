@@ -159,5 +159,16 @@
   {"slug": "juba", "name": "Juba", "photo": "juba", "actor": "Djimon Hounsou", "imdb": "nm0005023", "films": ["gladiator"]},
   {"slug": "hagen", "name": "Hagen", "photo": "hagen", "actor": "Ralf Moeller", "imdb": "nm0005241", "films": ["gladiator"]},
   {"slug": "quintus", "name": "Quintus", "photo": "quintus", "actor": "Tomas Arana", "imdb": "nm0032962", "films": ["gladiator"]},
-  {"slug": "tigris-of-gaul", "name": "Tigris of Gaul", "photo": "tigris", "actor": "Sven-Ole Thorsen", "imdb": "nm0861752", "films": ["gladiator"]}
+  {"slug": "tigris-of-gaul", "name": "Tigris of Gaul", "photo": "tigris", "actor": "Sven-Ole Thorsen", "imdb": "nm0861752", "films": ["gladiator"]},
+  {"slug": "indiana-jones", "name": "Indiana Jones", "photo": "indianajones", "actor": "Harrison Ford", "imdb": "nm0000148", "films": ["raiders-of-the-lost-ark"]},
+  {"slug": "marion-ravenwood", "name": "Marion Ravenwood", "photo": "marionravenwood", "actor": "Karen Allen", "imdb": "nm0000261", "films": ["raiders-of-the-lost-ark"]},
+  {"slug": "belloq", "name": "Belloq", "photo": "belloq", "actor": "Paul Freeman", "imdb": "nm0293550", "films": ["raiders-of-the-lost-ark"]},
+  {"slug": "toht", "name": "Toht", "photo": "toht", "actor": "Ronald Lacey", "imdb": "nm0479951", "films": ["raiders-of-the-lost-ark"]},
+  {"slug": "sallah", "name": "Sallah", "photo": "sallah", "actor": "John Rhys-Davies", "imdb": "nm0722636", "films": ["raiders-of-the-lost-ark"]},
+  {"slug": "colonel-dietrich", "name": "Colonel Dietrich", "photo": "coloneldietrich", "actor": "Wolf Kahler", "imdb": "nm0434759", "films": ["raiders-of-the-lost-ark"]},
+  {"slug": "satipo", "name": "Satipo", "photo": "satipo", "actor": "Alfred Molina", "imdb": "nm0000547", "films": ["raiders-of-the-lost-ark"]},
+  {"slug": "cairo-swordsman", "name": "Cairo Swordsman", "photo": "cairoswordsman", "actor": "Terry Richards", "imdb": "nm0724358", "films": ["raiders-of-the-lost-ark"]},
+  {"slug": "german-mechanic", "name": "German Mechanic", "photo": "germanmechanic", "actor": "Pat Roach", "imdb": "nm0730053", "films": ["raiders-of-the-lost-ark"]},
+  {"slug": "german-soldiers", "name": "German soldiers", "photo": "germansoldiers", "note": "Dietrich’s troops", "films": ["raiders-of-the-lost-ark"]},
+  {"slug": "tohts-men", "name": "Toht’s men", "photo": "tohtsmen", "note": "The gunmen Toht brings to Marion’s bar", "films": ["raiders-of-the-lost-ark"]}
 ]
