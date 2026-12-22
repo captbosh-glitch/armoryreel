@@ -71,5 +71,6 @@
   {"slug": "friday-the-13th-part-iii", "title": "Friday the 13th Part III", "year": 1982, "genre": "horror", "poster": "friday13", "imdb": "tt0083972"},
   {"slug": "evil-dead-ii", "title": "Evil Dead II", "year": 1987, "genre": "horror", "poster": "evildead2", "imdb": "tt0092991"},
   {"slug": "the-matrix", "title": "The Matrix", "year": 1999, "genre": "sci-fi", "poster": "matrix", "imdb": "tt0133093"},
-  {"slug": "raiders-of-the-lost-ark", "title": "Raiders of the Lost Ark", "year": 1981, "genre": "action", "poster": "indianajonesraiders", "imdb": "tt0082971"}
+  {"slug": "raiders-of-the-lost-ark", "title": "Raiders of the Lost Ark", "year": 1981, "genre": "action", "poster": "indianajonesraiders", "imdb": "tt0082971"},
+  {"slug": "conan-the-barbarian", "title": "Conan the Barbarian", "year": 1982, "genre": "fantasy", "poster": "conanthebarbarian", "imdb": "tt0082198"}
 ]

@@ -171,5 +171,14 @@
   {"slug": "cairo-swordsman", "name": "Cairo Swordsman", "photo": "cairoswordsman", "actor": "Terry Richards", "imdb": "nm0724358", "films": ["raiders-of-the-lost-ark"]},
   {"slug": "german-mechanic", "name": "German Mechanic", "photo": "germanmechanic", "actor": "Pat Roach", "imdb": "nm0730053", "films": ["raiders-of-the-lost-ark"]},
   {"slug": "german-soldiers", "name": "German soldiers", "photo": "germansoldiers", "note": "Dietrich’s troops", "films": ["raiders-of-the-lost-ark"]},
-  {"slug": "tohts-men", "name": "Toht’s men", "photo": "tohtsmen", "note": "The gunmen Toht brings to Marion’s bar", "films": ["raiders-of-the-lost-ark"]}
+  {"slug": "tohts-men", "name": "Toht’s men", "photo": "tohtsmen", "note": "The gunmen Toht brings to Marion’s bar", "films": ["raiders-of-the-lost-ark"]},
+  {"slug": "conan", "name": "Conan", "photo": "conan", "actor": "Arnold Schwarzenegger", "imdb": "nm0000216", "films": ["conan-the-barbarian"]},
+  {"slug": "valeria", "name": "Valeria", "photo": "valeria", "actor": "Sandahl Bergman", "imdb": "nm0000922", "films": ["conan-the-barbarian"]},
+  {"slug": "subotai", "name": "Subotai", "photo": "subotai", "actor": "Gerry Lopez", "imdb": "nm0520068", "films": ["conan-the-barbarian"]},
+  {"slug": "thulsa-doom", "name": "Thulsa Doom", "photo": "thulsadoom", "actor": "James Earl Jones", "imdb": "nm0000469", "films": ["conan-the-barbarian"]},
+  {"slug": "rexor", "name": "Rexor", "photo": "rexor", "actor": "Ben Davidson", "imdb": "nm0203234", "films": ["conan-the-barbarian"]},
+  {"slug": "thorgrim", "name": "Thorgrim", "photo": "thorgrim", "actor": "Sven-Ole Thorsen", "imdb": "nm0861752", "films": ["conan-the-barbarian"]},
+  {"slug": "king-osric", "name": "King Osric", "photo": "kingosric", "actor": "Max von Sydow", "imdb": "nm0001884", "films": ["conan-the-barbarian"]},
+  {"slug": "conans-father", "name": "Conan’s Father", "photo": "conansdad", "actor": "William Smith", "imdb": "nm0810342", "films": ["conan-the-barbarian"]},
+  {"slug": "conans-mother", "name": "Conan’s Mother", "photo": "conansmom", "actor": "Nadiuska", "imdb": "nm0618920", "films": ["conan-the-barbarian"]}
 ]
