@@ -19,6 +19,7 @@
     "attack-of-the-clones",
     "revenge-of-the-sith"
   ],
+  "complete_series": ["John Wick", "Kill Bill", "The Lord of the Rings", "Rambo"],
   "not_used": [
     "weapons/m41a.jpg", "weapons/ee3.jpg", "gallery/starwars/e11-2.jpg", "weapons/ak47.jpg", "weapons/beretta81.jpg", "weapons/swmodel36.jpg", "gallery/scarface/chainsaw2.jpg",
     "gallery/commando/berreta1.jpg",

@@ -502,6 +502,39 @@ def gallery_tail(photos, videos, R):
 
 
 # ---------- film pages ----------
+ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX']
+
+
+def series_of(f):
+    """The film's series (or crossover) name and its films: by episode if they have one, else by release."""
+    name = f.get('series') or f.get('crossover')
+    if not name:
+        return None, []
+    fs = [x for x in FILMS if name in (x.get('series'), x.get('crossover'))]
+    return (name, sorted(fs, key=lambda x: (x.get('episode', 0), x['year']))) if len(fs) > 1 else (None, [])
+
+
+def series_nav(f, name, fs, R):
+    """The line under the title: series name, this film's place in it, and the films on either side."""
+    i = fs.index(f)
+    if f.get('episode'):
+        part = f'Episode {ROMAN[f["episode"]]}'
+    elif name in SITE.get('complete_series', []):
+        part = f'Film {i + 1} of {len(fs)}'
+    else:
+        part = ''    # we don't have every film, so a number would mislead
+    prev = f'<a href="{R}films/{fs[i - 1]["slug"]}/" rel="prev">&lsaquo; {esc(fs[i - 1]["title"])}</a>' if i else ''
+    nxt = f'<a href="{R}films/{fs[i + 1]["slug"]}/" rel="next">{esc(fs[i + 1]["title"])} &rsaquo;</a>' if i + 1 < len(fs) else ''
+    return (f'<nav class="snav" aria-label="{esc(name)} movies"><span class="mono">{esc(name)}{" · " + part if part else ""}</span>'
+            f'<div>{prev}{nxt}</div></nav>')
+
+
+def series_row(f, name, fs, R):
+    cards = ''.join(film_card(x, R).replace('class="film"', 'class="film here" aria-current="page"', 1) if x is f else film_card(x, R) for x in fs)
+    title = re.sub(r'^The ', '', name)
+    return sec(f'The {esc(title)} Movies', f'<div class="films">{cards}</div>')
+
+
 def build_film(f):
     R = '../../'
     g = GENRE[f['genre']]
@@ -511,7 +544,10 @@ def build_film(f):
     ext = f' {imdb("title/" + f["imdb"], f["title"], "IMDb")}' if f.get('imdb') else ''
     lede = (f'{plural(len(ws), "weapon")} on file, and who carries {"it" if len(ws) == 1 else "them"}.' if ws
             else 'The weapons for this film are coming soon.')
-    more = sorted([x for x in FILMS if x['genre'] == f['genre'] and x is not f],
+    sname, sfilms = series_of(f)
+    snav = series_nav(f, sname, sfilms, R) if sfilms else ''
+    srow = series_row(f, sname, sfilms, R) if sfilms else ''
+    more = sorted([x for x in FILMS if x['genre'] == f['genre'] and x is not f and x not in sfilms],
                   key=lambda x: (0 if W_BY_FILM[x['slug']] else 1, FILMS.index(x)))
     weapons = f'<div class="cards3">{"".join(wcard(w, R) for w in ws)}</div>' if ws else empty('No weapons on file yet.')
     chars = sec('Characters', f'<div class="chars">{"".join(char_card(c, R) for c in cs)}</div>') if cs else ''
@@ -528,6 +564,7 @@ def build_film(f):
         <div class="kicker">Film / {esc(g['short'])} / {f['year']}</div>
         <h1>{esc(f['title'])}</h1>
         <p class="lede">{lede}{ext}</p>
+        {snav}
         <div class="specs">{specs}</div>
       </div>
     </div>
@@ -539,6 +576,7 @@ def build_film(f):
   </div></section>
   {gal}
   {chars}
+  {srow}
   {more_html}
 </main>'''
     desc = (f'The weapons of {f["title"]} ({f["year"]}): ' + ', '.join(w['name'] for w in ws) + ', and who carries them.' if ws

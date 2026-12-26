@@ -29,3 +29,8 @@ Live at https://captbosh-glitch.github.io/armoryreel/ (noindexed for now).
 
 Films list A-Z by title, ignoring a leading "The" or "A". Give a film a `"series"` (e.g. `"Star Wars"`)
 to keep a franchise together: its films sort under the series name, in release order.
+
+Films in a series also link to each other: a line under the title, and a row of posters near the bottom.
+- `"episode"` (Star Wars) sets the story order and shows "Episode V". Without it, films run in release order.
+- `"crossover"` links films without changing the A-Z list (Freddy and Jason).
+- List a series in `complete_series` in `data/site.json` once every film is here, to show "Film 2 of 5".
