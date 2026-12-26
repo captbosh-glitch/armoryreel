@@ -180,5 +180,16 @@
   {"slug": "thorgrim", "name": "Thorgrim", "photo": "thorgrim", "actor": "Sven-Ole Thorsen", "imdb": "nm0861752", "films": ["conan-the-barbarian"]},
   {"slug": "king-osric", "name": "King Osric", "photo": "kingosric", "actor": "Max von Sydow", "imdb": "nm0001884", "films": ["conan-the-barbarian"]},
   {"slug": "conans-father", "name": "Conan’s Father", "photo": "conansdad", "actor": "William Smith", "imdb": "nm0810342", "films": ["conan-the-barbarian"]},
-  {"slug": "conans-mother", "name": "Conan’s Mother", "photo": "conansmom", "actor": "Nadiuska", "imdb": "nm0618920", "films": ["conan-the-barbarian"]}
+  {"slug": "conans-mother", "name": "Conan’s Mother", "photo": "conansmom", "actor": "Nadiuska", "imdb": "nm0618920", "films": ["conan-the-barbarian"]},
+  {"slug": "princess-leia", "name": "Princess Leia", "photo": "princessleia", "actor": "Carrie Fisher", "imdb": "nm0000402", "films": ["star-wars", "the-empire-strikes-back", "return-of-the-jedi"]},
+  {"slug": "chewbacca", "name": "Chewbacca", "photo": "chewbacca", "actor": "Peter Mayhew", "imdb": "nm0562679", "films": ["star-wars", "the-empire-strikes-back", "return-of-the-jedi"]},
+  {"slug": "lando-calrissian", "name": "Lando Calrissian", "photo": "landocalrissian", "actor": "Billy Dee Williams", "imdb": "nm0001850", "films": ["the-empire-strikes-back", "return-of-the-jedi"]},
+  {"slug": "boba-fett", "name": "Boba Fett", "photo": "bobafett", "actor": "Jeremy Bulloch", "imdb": "nm0120116", "films": ["the-empire-strikes-back", "return-of-the-jedi"]},
+  {"slug": "tusken-raider", "name": "Tusken Raider", "photo": "tuskenraider", "actor": "Peter Diamond", "imdb": "nm0224701", "films": ["star-wars"]},
+  {"slug": "dengar", "name": "Dengar", "photo": "dengar", "actor": "Morris Bush", "imdb": "nm0124173", "films": ["the-empire-strikes-back"]},
+  {"slug": "ig-88", "name": "IG-88", "photo": "ig88", "note": "Assassin droid, built from scrap parts", "films": ["the-empire-strikes-back"]},
+  {"slug": "bossk", "name": "Bossk", "photo": "bossk", "actor": "Alan Harris", "films": ["the-empire-strikes-back"]},
+  {"slug": "4-lom", "name": "4-LOM", "photo": "4lom", "actor": "Chris Parsons", "films": ["the-empire-strikes-back"]},
+  {"slug": "zuckuss", "name": "Zuckuss", "photo": "zuckus", "actor": "Cathy Munroe", "imdb": "nm1071399", "films": ["the-empire-strikes-back"]},
+  {"slug": "biker-scouts", "name": "Biker Scouts", "photo": "bikerscout", "note": "The Empire’s speeder bike troopers", "films": ["return-of-the-jedi"]}
 ]
