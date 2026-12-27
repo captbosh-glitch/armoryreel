@@ -192,5 +192,12 @@
   {"slug": "bossk", "name": "Bossk", "photo": "bossk", "actor": "Alan Harris", "films": ["the-empire-strikes-back"]},
   {"slug": "4-lom", "name": "4-LOM", "photo": "4lom", "actor": "Chris Parsons", "films": ["the-empire-strikes-back"]},
   {"slug": "zuckuss", "name": "Zuckuss", "photo": "zuckus", "actor": "Cathy Munroe", "imdb": "nm1071399", "films": ["the-empire-strikes-back"]},
-  {"slug": "biker-scouts", "name": "Biker Scouts", "photo": "bikerscout", "note": "The Empire’s speeder bike troopers", "films": ["return-of-the-jedi"]}
+  {"slug": "biker-scouts", "name": "Biker Scouts", "photo": "bikerscout", "note": "The Empire’s speeder bike troopers", "films": ["return-of-the-jedi"]},
+  {"slug": "ash-williams", "name": "Ash Williams", "photo": "ash", "actor": "Bruce Campbell", "imdb": "nm0132257", "films": ["evil-dead-ii"]},
+  {"slug": "annie-knowby", "name": "Annie Knowby", "photo": "annie", "actor": "Sarah Berry", "imdb": "nm0077670", "films": ["evil-dead-ii"]},
+  {"slug": "jake", "name": "Jake", "photo": "jake", "actor": "Dan Hicks", "imdb": "nm0382830", "films": ["evil-dead-ii"]},
+  {"slug": "bobby-joe", "name": "Bobby Joe", "photo": "bobbyjoe", "actor": "Kassie Wesley", "imdb": "nm0219990", "films": ["evil-dead-ii"]},
+  {"slug": "ed-getley", "name": "Ed Getley", "photo": "ed", "actor": "Richard Domeier", "imdb": "nm0231353", "films": ["evil-dead-ii"]},
+  {"slug": "linda", "name": "Linda", "photo": "linda", "actor": "Denise Bixler", "imdb": "nm0084659", "films": ["evil-dead-ii"]},
+  {"slug": "henrietta-knowby", "name": "Henrietta Knowby", "photo": "henrietta", "actor": "Ted Raimi", "imdb": "nm0001646", "films": ["evil-dead-ii"]}
 ]
