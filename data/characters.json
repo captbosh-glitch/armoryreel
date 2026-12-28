@@ -231,5 +231,6 @@
   {"slug": "campbell", "name": "Campbell", "photo": "campbell", "actor": "James Cosmo", "imdb": "nm0181920", "films": ["braveheart"]},
   {"slug": "murron", "name": "Murron", "photo": "muron", "actor": "Catherine McCormack", "imdb": "nm0001517", "films": ["braveheart"]},
   {"slug": "robert-the-bruce", "name": "Robert the Bruce", "photo": "robertthebruce", "actor": "Angus Macfadyen", "imdb": "nm0005171", "films": ["braveheart"]},
-  {"slug": "morrison", "name": "Morrison", "photo": "morrison", "actor": "Tommy Flanagan", "imdb": "nm0281107", "films": ["braveheart"]}
+  {"slug": "morrison", "name": "Morrison", "photo": "morrison", "actor": "Tommy Flanagan", "imdb": "nm0281107", "films": ["braveheart"]},
+  {"slug": "malcolm-wallace", "name": "Malcolm Wallace", "photo": "malcolmwallace", "actor": "Sean Lawlor", "imdb": "nm0492566", "films": ["braveheart"]}
 ]
