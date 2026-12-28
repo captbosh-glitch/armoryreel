@@ -224,5 +224,12 @@
   {"slug": "stevens", "name": "Stevens", "photo": "stevens", "actor": "Antonio Casas", "imdb": "nm0143030", "films": ["the-good-the-bad-and-the-ugly"]},
   {"slug": "bill-carson", "name": "Bill Carson", "photo": "billcarson", "actor": "Antonio Casale", "imdb": "nm0142804", "films": ["the-good-the-bad-and-the-ugly"]},
   {"slug": "father-ramirez", "name": "Father Ramirez", "photo": "fatherramirez", "actor": "Luigi Pistilli", "imdb": "nm0685559", "films": ["the-good-the-bad-and-the-ugly"]},
-  {"slug": "maria", "name": "Maria", "photo": "maria", "actor": "Rada Rassimov", "imdb": "nm0711502", "films": ["the-good-the-bad-and-the-ugly"]}
+  {"slug": "maria", "name": "Maria", "photo": "maria", "actor": "Rada Rassimov", "imdb": "nm0711502", "films": ["the-good-the-bad-and-the-ugly"]},
+  {"slug": "william-wallace", "name": "William Wallace", "photo": "williamwallace", "actor": "Mel Gibson", "imdb": "nm0000154", "films": ["braveheart"]},
+  {"slug": "hamish", "name": "Hamish", "photo": "hamish", "actor": "Brendan Gleeson", "imdb": "nm0322407", "films": ["braveheart"]},
+  {"slug": "stephen-of-ireland", "name": "Stephen of Ireland", "photo": "stephen", "actor": "David O’Hara", "imdb": "nm0641244", "films": ["braveheart"]},
+  {"slug": "campbell", "name": "Campbell", "photo": "campbell", "actor": "James Cosmo", "imdb": "nm0181920", "films": ["braveheart"]},
+  {"slug": "murron", "name": "Murron", "photo": "muron", "actor": "Catherine McCormack", "imdb": "nm0001517", "films": ["braveheart"]},
+  {"slug": "robert-the-bruce", "name": "Robert the Bruce", "photo": "robertthebruce", "actor": "Angus Macfadyen", "imdb": "nm0005171", "films": ["braveheart"]},
+  {"slug": "morrison", "name": "Morrison", "photo": "morrison", "actor": "Tommy Flanagan", "imdb": "nm0281107", "films": ["braveheart"]}
 ]
