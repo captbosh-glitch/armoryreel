@@ -199,5 +199,20 @@
   {"slug": "bobby-joe", "name": "Bobby Joe", "photo": "bobbyjoe", "actor": "Kassie Wesley", "imdb": "nm0219990", "films": ["evil-dead-ii"]},
   {"slug": "ed-getley", "name": "Ed Getley", "photo": "ed", "actor": "Richard Domeier", "imdb": "nm0231353", "films": ["evil-dead-ii"]},
   {"slug": "linda", "name": "Linda", "photo": "linda", "actor": "Denise Bixler", "imdb": "nm0084659", "films": ["evil-dead-ii"]},
-  {"slug": "henrietta-knowby", "name": "Henrietta Knowby", "photo": "henrietta", "actor": "Ted Raimi", "imdb": "nm0001646", "films": ["evil-dead-ii"]}
+  {"slug": "henrietta-knowby", "name": "Henrietta Knowby", "photo": "henrietta", "actor": "Ted Raimi", "imdb": "nm0001646", "films": ["evil-dead-ii"]},
+  {"slug": "captain-miller", "name": "Captain Miller", "photo": "miller", "actor": "Tom Hanks", "imdb": "nm0000158", "films": ["saving-private-ryan"]},
+  {"slug": "sergeant-horvath", "name": "Sergeant Horvath", "photo": "horvath", "actor": "Tom Sizemore", "imdb": "nm0001744", "films": ["saving-private-ryan"]},
+  {"slug": "private-reiben", "name": "Private Reiben", "photo": "reiben", "actor": "Edward Burns", "imdb": "nm0122653", "films": ["saving-private-ryan"]},
+  {"slug": "private-jackson", "name": "Private Jackson", "photo": "jackson", "actor": "Barry Pepper", "imdb": "nm0001608", "films": ["saving-private-ryan"]},
+  {"slug": "private-mellish", "name": "Private Mellish", "photo": "mellish", "actor": "Adam Goldberg", "imdb": "nm0004965", "films": ["saving-private-ryan"]},
+  {"slug": "private-caparzo", "name": "Private Caparzo", "photo": "caparzo", "actor": "Vin Diesel", "imdb": "nm0004874", "films": ["saving-private-ryan"]},
+  {"slug": "medic-wade", "name": "Medic Wade", "photo": "wade", "actor": "Giovanni Ribisi", "imdb": "nm0000610", "films": ["saving-private-ryan"]},
+  {"slug": "corporal-upham", "name": "Corporal Upham", "photo": "upham", "actor": "Jeremy Davies", "imdb": "nm0001111", "films": ["saving-private-ryan"]},
+  {"slug": "private-ryan", "name": "Private Ryan", "photo": "ryan", "actor": "Matt Damon", "imdb": "nm0000354", "films": ["saving-private-ryan"]},
+  {"slug": "wrong-private-ryan", "name": "Private Ryan (the wrong one)", "photo": "wrongryan", "actor": "Nathan Fillion", "imdb": "nm0277213", "films": ["saving-private-ryan"]},
+  {"slug": "captain-hamill", "name": "Captain Hamill", "photo": "capthamill", "actor": "Ted Danson", "imdb": "nm0001101", "films": ["saving-private-ryan"]},
+  {"slug": "steamboat-willie", "name": "Steamboat Willie", "photo": "germanprisoner", "actor": "Joerg Stadler", "imdb": "nm0821152", "films": ["saving-private-ryan"]},
+  {"slug": "us-rangers", "name": "U.S. Rangers", "photo": "usrangers", "note": "First up Omaha Beach", "films": ["saving-private-ryan"]},
+  {"slug": "paratroopers-101st", "name": "101st Airborne", "photo": "paratroopers101", "note": "The paratroopers at Ramelle", "films": ["saving-private-ryan"]},
+  {"slug": "normandy-germans", "name": "Germans in Normandy", "photo": "normandygermans", "note": "Omaha Beach to Ramelle", "films": ["saving-private-ryan"]}
 ]
