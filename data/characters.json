@@ -206,7 +206,7 @@
   {"slug": "private-jackson", "name": "Private Jackson", "photo": "jackson", "actor": "Barry Pepper", "imdb": "nm0001608", "films": ["saving-private-ryan"]},
   {"slug": "private-mellish", "name": "Private Mellish", "photo": "mellish", "actor": "Adam Goldberg", "imdb": "nm0004965", "films": ["saving-private-ryan"]},
   {"slug": "private-caparzo", "name": "Private Caparzo", "photo": "caparzo", "actor": "Vin Diesel", "imdb": "nm0004874", "films": ["saving-private-ryan"]},
-  {"slug": "medic-wade", "name": "Medic Wade", "photo": "wade", "actor": "Giovanni Ribisi", "imdb": "nm0000610", "films": ["saving-private-ryan"]},
+  {"slug": "medic-wade", "name": "Medic Wade", "photo": "spr-wade2", "actor": "Giovanni Ribisi", "imdb": "nm0000610", "films": ["saving-private-ryan"]},
   {"slug": "corporal-upham", "name": "Corporal Upham", "photo": "upham", "actor": "Jeremy Davies", "imdb": "nm0001111", "films": ["saving-private-ryan"]},
   {"slug": "private-ryan", "name": "Private Ryan", "photo": "ryan", "actor": "Matt Damon", "imdb": "nm0000354", "films": ["saving-private-ryan"]},
   {"slug": "wrong-private-ryan", "name": "Private Ryan (the wrong one)", "photo": "wrongryan", "actor": "Nathan Fillion", "imdb": "nm0277213", "films": ["saving-private-ryan"]},
