@@ -214,5 +214,15 @@
   {"slug": "steamboat-willie", "name": "Steamboat Willie", "photo": "germanprisoner", "actor": "Joerg Stadler", "imdb": "nm0821152", "films": ["saving-private-ryan"]},
   {"slug": "us-rangers", "name": "U.S. Rangers", "photo": "usrangers", "note": "First up Omaha Beach", "films": ["saving-private-ryan"]},
   {"slug": "paratroopers-101st", "name": "101st Airborne", "photo": "paratroopers101", "note": "The paratroopers at Ramelle", "films": ["saving-private-ryan"]},
-  {"slug": "normandy-germans", "name": "Germans in Normandy", "photo": "normandygermans", "note": "Omaha Beach to Ramelle", "films": ["saving-private-ryan"]}
+  {"slug": "normandy-germans", "name": "Germans in Normandy", "photo": "normandygermans", "note": "Omaha Beach to Ramelle", "films": ["saving-private-ryan"]},
+  {"slug": "blondie", "name": "Blondie", "photo": "blondie", "actor": "Clint Eastwood", "imdb": "nm0000142", "films": ["the-good-the-bad-and-the-ugly"]},
+  {"slug": "angel-eyes", "name": "Angel Eyes", "photo": "angeleyes", "actor": "Lee Van Cleef", "imdb": "nm0001812", "films": ["the-good-the-bad-and-the-ugly"]},
+  {"slug": "tuco", "name": "Tuco", "photo": "tuco", "actor": "Eli Wallach", "imdb": "nm0908919", "films": ["the-good-the-bad-and-the-ugly"]},
+  {"slug": "union-captain", "name": "Union Captain", "photo": "unioncaptain", "actor": "Aldo Giuffrè", "imdb": "nm0321294", "films": ["the-good-the-bad-and-the-ugly"]},
+  {"slug": "corporal-wallace", "name": "Corporal Wallace", "photo": "corporalwallace", "actor": "Mario Brega", "imdb": "nm0103828", "films": ["the-good-the-bad-and-the-ugly"]},
+  {"slug": "one-armed-bounty-hunter", "name": "One-Armed Bounty Hunter", "photo": "onearmedbountyhunter", "actor": "Al Mulock", "imdb": "nm0612468", "films": ["the-good-the-bad-and-the-ugly"]},
+  {"slug": "stevens", "name": "Stevens", "photo": "stevens", "actor": "Antonio Casas", "imdb": "nm0143030", "films": ["the-good-the-bad-and-the-ugly"]},
+  {"slug": "bill-carson", "name": "Bill Carson", "photo": "billcarson", "actor": "Antonio Casale", "imdb": "nm0142804", "films": ["the-good-the-bad-and-the-ugly"]},
+  {"slug": "father-ramirez", "name": "Father Ramirez", "photo": "fatherramirez", "actor": "Luigi Pistilli", "imdb": "nm0685559", "films": ["the-good-the-bad-and-the-ugly"]},
+  {"slug": "maria", "name": "Maria", "photo": "maria", "actor": "Rada Rassimov", "imdb": "nm0711502", "films": ["the-good-the-bad-and-the-ugly"]}
 ]
