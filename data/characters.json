@@ -232,5 +232,13 @@
   {"slug": "murron", "name": "Murron", "photo": "muron", "actor": "Catherine McCormack", "imdb": "nm0001517", "films": ["braveheart"]},
   {"slug": "robert-the-bruce", "name": "Robert the Bruce", "photo": "robertthebruce", "actor": "Angus Macfadyen", "imdb": "nm0005171", "films": ["braveheart"]},
   {"slug": "morrison", "name": "Morrison", "photo": "morrison", "actor": "Tommy Flanagan", "imdb": "nm0281107", "films": ["braveheart"]},
-  {"slug": "malcolm-wallace", "name": "Malcolm Wallace", "photo": "malcolmwallace", "actor": "Sean Lawlor", "imdb": "nm0492566", "films": ["braveheart"]}
+  {"slug": "malcolm-wallace", "name": "Malcolm Wallace", "photo": "malcolmwallace", "actor": "Sean Lawlor", "imdb": "nm0492566", "films": ["braveheart"]},
+  {"slug": "leonidas", "name": "King Leonidas", "photo": "leonidas", "actor": "Gerard Butler", "imdb": "nm0124930", "films": ["300"]},
+  {"slug": "queen-gorgo", "name": "Queen Gorgo", "photo": "gorgo", "actor": "Lena Headey", "imdb": "nm0372176", "films": ["300"]},
+  {"slug": "dilios", "name": "Dilios", "photo": "dillios", "actor": "David Wenham", "imdb": "nm0920992", "films": ["300"]},
+  {"slug": "stelios", "name": "Stelios", "photo": "stelios", "actor": "Michael Fassbender", "imdb": "nm1055413", "films": ["300"]},
+  {"slug": "astinos", "name": "Astinos", "photo": "astinos", "actor": "Tom Wisdom", "imdb": "nm0936300", "films": ["300"]},
+  {"slug": "captain-artemis", "name": "Captain Artemis", "photo": "captainartemis", "actor": "Vincent Regan", "imdb": "nm0716490", "films": ["300"]},
+  {"slug": "xerxes", "name": "Xerxes", "photo": "xerxes", "actor": "Rodrigo Santoro", "imdb": "nm0763928", "films": ["300"]},
+  {"slug": "the-immortals", "name": "The Immortals", "photo": "immmortal", "note": "Xerxes’s masked personal guard", "films": ["300"]}
 ]
