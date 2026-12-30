@@ -240,5 +240,17 @@
   {"slug": "astinos", "name": "Astinos", "photo": "astinos", "actor": "Tom Wisdom", "imdb": "nm0936300", "films": ["300"]},
   {"slug": "captain-artemis", "name": "Captain Artemis", "photo": "captainartemis", "actor": "Vincent Regan", "imdb": "nm0716490", "films": ["300"]},
   {"slug": "xerxes", "name": "Xerxes", "photo": "xerxes", "actor": "Rodrigo Santoro", "imdb": "nm0763928", "films": ["300"]},
-  {"slug": "the-immortals", "name": "The Immortals", "photo": "immmortal", "note": "Xerxes’s masked personal guard", "films": ["300"]}
+  {"slug": "the-immortals", "name": "The Immortals", "photo": "immmortal", "note": "Xerxes’s masked personal guard", "films": ["300"]},
+  {"slug": "private-joker", "name": "Private Joker", "photo": "joker", "actor": "Matthew Modine", "imdb": "nm0000546", "films": ["full-metal-jacket"]},
+  {"slug": "private-pyle", "name": "Private Pyle", "photo": "pyle", "actor": "Vincent D’Onofrio", "imdb": "nm0000352", "films": ["full-metal-jacket"]},
+  {"slug": "sergeant-hartman", "name": "Sergeant Hartman", "photo": "hartman", "actor": "R. Lee Ermey", "imdb": "nm0000388", "films": ["full-metal-jacket"]},
+  {"slug": "animal-mother", "name": "Animal Mother", "photo": "animalmother", "actor": "Adam Baldwin", "imdb": "nm0000284", "films": ["full-metal-jacket"]},
+  {"slug": "private-cowboy", "name": "Private Cowboy", "photo": "cowboy", "actor": "Arliss Howard", "imdb": "nm0397124", "films": ["full-metal-jacket"]},
+  {"slug": "eightball", "name": "Eightball", "photo": "eightball", "actor": "Dorian Harewood", "imdb": "nm0002126", "films": ["full-metal-jacket"]},
+  {"slug": "rafterman", "name": "Rafterman", "photo": "rafterman", "actor": "Kevyn Major Howard", "imdb": "nm0397441", "films": ["full-metal-jacket"]},
+  {"slug": "crazy-earl", "name": "Crazy Earl", "photo": "crazyearl", "actor": "Kieron Jecchinis", "imdb": "nm0420029", "films": ["full-metal-jacket"]},
+  {"slug": "the-rock", "name": "T.H.E. Rock", "photo": "therock", "actor": "Sal Lopez", "imdb": "nm0520199", "films": ["full-metal-jacket"]},
+  {"slug": "mr-touchdown", "name": "Mr. Touchdown", "photo": "mrtouchdown", "actor": "Ed O’Ross", "imdb": "nm0642522", "films": ["full-metal-jacket"]},
+  {"slug": "door-gunner", "name": "Door Gunner", "photo": "doorgunner", "actor": "Tim Colceri", "imdb": "nm0170381", "films": ["full-metal-jacket"]},
+  {"slug": "viet-cong-sniper", "name": "Viet Cong Sniper", "photo": "vcsniper", "actor": "Ngoc Le", "imdb": "nm0494707", "films": ["full-metal-jacket"]}
 ]
